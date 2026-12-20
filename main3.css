@@ -1,0 +1,58 @@
+
+a:link {
+  color: 315666;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: 315666;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: 315666;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+a:active {
+  color: 315666;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+.publication-conference b {
+  color: #996969;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 1.07em;
+/*  font-variant: small-caps;*/
+  border-bottom: 0px solid #777;
+}
+
+
+.publication-conference {
+  margin-top: 2pt;
+  color: #777;
+  /*font-family: "Open Sans";*/
+  font-size: 0.9em;
+  font-style: normal;
+  /*margin-left: 24pt;*/
+}
+
+.publication-link a {
+		color: #4CA034;
+		text-decoration: none;
+}
+
+.publication-link a:hover {
+		color: #6CA054;
+		text-decoration: underline;
+}
+
+.title {
+  font-weight: 600;
+  text-decoration: none;	
+}
